@@ -1,0 +1,40 @@
+@charset "utf-8";
+/**
+* 共通
+-------------------------------*/
+html *{
+	margin: 0;
+	padding:0;
+	box-sizing: border-box;
+	font-family: YuGothic,'Yu Gothic',YuGothic,'Yu Gothic',sans-serif;
+}
+ul {
+	list-style-type: none;
+	padding-left: 0px;
+}
+/**
+* ヘッダー
+-------------------------------*/
+header {
+	background-color: #00947a;
+	padding: .7rem 1.5rem;
+}
+/**
+* メイン
+-------------------------------*/
+/* 選択ボックス */
+.select-area {
+	width: 370px;
+	height: 500px;
+	padding: .7rem 1rem;
+}
+.select-area > li {
+	padding: .2rem .5rem;
+	margin-bottom: .2rem;
+}
+.select-area > li.select-li {
+	background-color: #f0f8ff;
+}
+.select-area > li > label {
+	display: block;
+}
