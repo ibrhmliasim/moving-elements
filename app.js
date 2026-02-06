@@ -2,7 +2,7 @@
  *
  * 演習課題　実装例
  *
- * @author:
+ * @author: asim
  * @version: 1.0
  *
  ---------------------------------------------------------------------------------*/
@@ -45,7 +45,7 @@
         // li を右にまたは左に移動してボタンの状態を更新する // - - - -  新しい - - - -
         $(document).on('click', '[data-move-btn]', function () {
             const from = $(this).attr('data-move-btn');
-            const to = (from === '#left-select-area') //if "FROM" is left area then "TO" is right area
+            const to = (from === '#left-select-area')
                             ? '#right-select-area'
                             : '#left-select-area';
 
